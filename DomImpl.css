@@ -1,0 +1,38 @@
+.container{
+    /* background-color: yellowgreen; */
+    display: flex;
+    justify-content: center;
+    text-align: center;
+    margin: 30px;
+    padding: 20px;
+}
+
+body{
+     display: flex;
+    justify-content: center;
+    text-align: center;
+}
+
+.box{
+    margin: 40px;
+    display: flex;
+    justify-content: center;
+    /* text-align: center; */
+    align-items: center;
+    width: 100px;
+    height: 100px;
+    border: 3px solid black;
+    /* background-color: aqua; */
+    font-style: italic;
+
+
+}
+
+.Btn{
+  color: rgb(112, 108, 108); 
+  padding: 10px; 
+}
+.inputel{
+      padding: 10px; 
+
+}
